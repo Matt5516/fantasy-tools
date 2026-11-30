@@ -402,6 +402,41 @@ if FPA_D and len(FPA_D['teams']) >= 28:
           f'Fantasy points allowed by position {SEASON}: every NFL defense ranked against QB, RB, WR and TE in PPR points per game. Softest matchups first. Through Week {fpa_wk}.',
           f'Fantasy points allowed by position ({SEASON})', 'Defense vs position, ranked. Rank 1 is the softest matchup.', ans, body,
           cta=('Compare two players', ''), cta_text='Got a matchup call? Compare your options.', featured=True, ld_extra=[faq_ld(faqs)])
+# ---- fantasy playoff schedule (weeks 15-17): nflverse games + fantasy points allowed above; schedule cached in data/playoff-schedule.json ----
+import playoff_schedule as PFS
+PFS_SLUG = 'fantasy-playoff-schedule'
+PFS_D = PFS.load(SEASON) if SEASON else None
+if FPA_D and len(FPA_D['teams']) >= 28 and PFS_D and len(PFS_D['teams']) >= 28:
+    pfs_wks = PFS_D['weeks']; sections = ''; best = {}; faqs = []
+    tn = lambda t: FPA_NAMES.get(t, t)
+    for pos in ('QB', 'RB', 'WR', 'TE'):
+        rows = []
+        for t, sch in PFS_D['teams'].items():
+            vals = [FPA_D['teams'][o[0]][pos][0] for o in sch.values() if o and o[0] in FPA_D['teams']]
+            if vals: rows.append((sum(vals) / len(vals), t))
+        rows.sort(key=lambda r: (-r[0], r[1])); best[pos] = rows[:3]; hard = rows[-1]
+        def cell(o):
+            if not o: return '<td class="hint">Bye</td>'
+            return f'<td>{"vs" if o[1] == "H" else "@"} {E(o[0])} <span class="hint" style="display:inline">{FPA_D["teams"][o[0]][pos][0]:.1f}</span></td>' if o[0] in FPA_D['teams'] else f'<td>{"vs" if o[1] == "H" else "@"} {E(o[0])}</td>'
+        ftr = ''.join(f'<tr><td>{i+1}</td><td style="text-align:left"><strong>{E(tn(t))}</strong> <span class="hint" style="display:inline">{E(t)}</span></td>' + ''.join(cell(PFS_D['teams'][t].get(str(w))) for w in pfs_wks) + f'<td><b>{a:.1f}</b></td></tr>' for i, (a, t) in enumerate(rows))
+        sections += (f'<h2 id="{pos.lower()}">{pos} playoff schedule: Weeks {pfs_wks[0]} to {pfs_wks[-1]}</h2>'
+                     f'<p>Best: {E(tn(rows[0][1]))} ({rows[0][0]:.1f}), {E(tn(rows[1][1]))} ({rows[1][0]:.1f}) and {E(tn(rows[2][1]))} ({rows[2][0]:.1f}). Toughest: {E(tn(hard[1]))} ({hard[0]:.1f}).</p>'
+                     f'<div class="table-scroll"><table><thead><tr><th scope="col">Rank</th><th scope="col" style="text-align:left">Team</th>' + ''.join(f'<th scope="col">Wk {w}</th>' for w in pfs_wks) + f'<th scope="col">Avg pts allowed to {pos}</th></tr></thead><tbody>{ftr}</tbody></table></div>')
+        faqs.append((f'Which team has the easiest fantasy playoff schedule for {POSW[pos]}?', f'The {tn(rows[0][1])} do, at {rows[0][0]:.1f} PPR points per game allowed to {pos}s by their Week {pfs_wks[0]} to {pfs_wks[-1]} opponents. The {tn(rows[1][1])} ({rows[1][0]:.1f}) and {tn(rows[2][1])} ({rows[2][0]:.1f}) are next. The {tn(hard[1])} have the toughest at {hard[0]:.1f}.'))
+    faqs.append(('Which weeks are the fantasy playoffs?', 'Most leagues play the semifinals and final in Weeks 15 to 17 of the NFL season, with Week 18 left out. Check your league settings: some start in Week 14 or play two-week rounds.'))
+    faqs.append(('How is the playoff matchup score calculated?', f'It is the average PPR points per game each opponent has allowed to that position this season, averaged over Weeks {pfs_wks[0]} to {pfs_wks[-1]}. A bye week counts as no game. Rank 1 is the softest schedule.'))
+    faqs.append(('Should I trade for players with a good playoff schedule?', 'Treat it as a tiebreaker. Talent and role matter more, but between two close players, take the one facing three soft defenses. Check the injury report before you pull the trigger.'))
+    nm = lambda p, i: tn(best[p][i][1])
+    ans = (f'Easiest {SEASON} fantasy playoff schedules, Weeks {pfs_wks[0]} to {pfs_wks[-1]}: <strong>{nm("QB", 0)}</strong> for QBs ({best["QB"][0][0]:.1f} PPR points allowed per game), <strong>{nm("RB", 0)}</strong> for RBs ({best["RB"][0][0]:.1f}), '
+           f'<strong>{nm("WR", 0)}</strong> for WRs ({best["WR"][0][0]:.1f}) and <strong>{nm("TE", 0)}</strong> for TEs ({best["TE"][0][0]:.1f}). Through Week {FPA_D["weeks"]}.')
+    body = (f'<p>Rank 1 faces the softest defenses, so it is the best playoff schedule. Jump to <a href="#qb">QB</a> · <a href="#rb">RB</a> · <a href="#wr">WR</a> · <a href="#te">TE</a>. The small number under each opponent is the PPR points that defense allows to the position per game.</p>' + sections
+            + '<h2>What this does not cover</h2><p>It uses season-to-date points allowed. It does not adjust for injuries, weather or a defense that changes down the stretch, so recheck it before the playoffs start.</p>'
+            + f'<p>Put it to work: <a href="../{FPA_SLUG}/">defense vs position</a>, the <a href="../week-{WEEK}-start-sit/">Week {WEEK} start/sit cheat sheet</a> and the <a href="../rest-of-season-rankings/">rest of season rankings</a>.</p>'
+            + f'<p class="hint">Points allowed through Week {FPA_D["weeks"]}, {SEASON} season. Source: <a href="https://github.com/nflverse" rel="noopener">nflverse</a> (CC BY 4.0).</p>' + faq_html(faqs))
+    write(PFS_SLUG, 'Weekly start/sit', 'Fantasy playoff schedule', f'Fantasy Playoff Schedule {SEASON}: Best Matchups for Weeks {pfs_wks[0]}-{pfs_wks[-1]}',
+          f'Fantasy playoff schedule {SEASON}: every NFL team ranked by Week {pfs_wks[0]}, {pfs_wks[1]} and {pfs_wks[-1]} matchups for QB, RB, WR and TE. Easiest schedules first.',
+          f'Fantasy playoff schedule ({SEASON})', f'Weeks {pfs_wks[0]} to {pfs_wks[-1]} matchups, ranked by position. Rank 1 is the softest.', ans, body,
+          cta=('Compare two players', ''), cta_text='Got a playoff trade in mind? Compare your options.', featured=True, ld_extra=[faq_ld(faqs)])
 # ---- weekly position rankings (targets "week N rb rankings", "week N flex rankings", "week N kicker rankings", "week N defense streamers") ----
 # Rolls with the same WEEK as week-N-start-sit; older weeks become redirect stubs. Data: Sleeper weekly projections (data/players.json: players, kd, opp).
 import rankings as RK
@@ -903,6 +938,14 @@ if (ROOT / FPA_SLUG).exists():
         if not f.exists(): continue
         h = re.sub(r'<!--fpa-->.*?<!--/fpa-->', '', f.read_text(), flags=re.S)
         h = h.replace('<main id="main"><div class="wrap">', '<main id="main"><div class="wrap"><!--fpa--><p class="hint" style="margin:10px 0 0">Which defenses give up the most points? See <a href="../' + FPA_SLUG + '/"><strong>fantasy points allowed by position</strong></a>.</p><!--/fpa-->', 1)
+        f.write_text(h)
+# ---- link the fantasy playoff schedule from the fantasy points allowed page and the ROS rankings pages (idempotent) ----
+if (ROOT / PFS_SLUG).exists():
+    for rel in [f'{FPA_SLUG}/index.html'] + [f'rest-of-season-{k}rankings/index.html' for k in ('', 'qb-', 'rb-', 'wr-', 'te-')]:
+        f = ROOT / rel
+        if not f.exists(): continue
+        h = re.sub(r'<!--pfs-->.*?<!--/pfs-->', '', f.read_text(), flags=re.S)
+        h = h.replace('<main id="main"><div class="wrap">', '<main id="main"><div class="wrap"><!--pfs--><p class="hint" style="margin:10px 0 0">Planning for the playoffs? See the <a href="../' + PFS_SLUG + '/"><strong>fantasy playoff schedule</strong></a>: Weeks 15 to 17 matchups by position.</p><!--/pfs-->', 1)
         f.write_text(h)
 # ---- blog entry points on every page: nav + footer links, and a "Latest articles" block on the home page (idempotent) ----
 if ARTS:
