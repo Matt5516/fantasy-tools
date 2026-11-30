@@ -25,7 +25,7 @@ Three more tight ends in range have no Week 8 projection: Juwan Johnson, Terranc
 | [Brenton Strange](/dynasty-value-brenton-strange/) (JAX) | 25 | **1,195** | 10.9 | 10 | 13.2 | 1,075,761 | — |
 | [Dallas Goedert](/dynasty-value-dallas-goedert/) (PHI) | 31 | **501** | 10.2 | 11.4 | 10.6 | — | — |
 | [Jake Ferguson](/dynasty-value-jake-ferguson/) (DAL) | 27 | **455** | 9.8 | 6.4 | 2.7 | 142,490 | — |
-| [Hunter Henry](/dynasty-value-hunter-henry/) (NE) | 31 | **276** | 9.6 | 9.7 | 14.1 | 318,978 | — |
+| Hunter Henry (NE) | 31 | **276** | 9.6 | 9.7 | 14.1 | 318,978 | — |
 | [Pat Freiermuth](/dynasty-value-pat-freiermuth/) (PIT) | 28 | **287** | 9.4 | 9.6 | 9.5 | — | — |
 | Mark Andrews (BAL) | 31 | **318** | 9 | 7.2 | 3.8 | 119,052 | — |
 | AJ Barner (SEA) | 24 | **240** | 8.4 | 6.2 | 6.1 | 159,048 | — |

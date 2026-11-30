@@ -24,8 +24,8 @@ Strange and Henry tie at 9.9, so season PPG breaks the tie.
 |---|---|---|---|---|---|---|---|
 | [Travis Kelce](/dynasty-value-travis-kelce/) (KC) | 37 | **1,500** | 12.3 | 12.4 | 12.5 | — | — |
 | [Brenton Strange](/dynasty-value-brenton-strange/) (JAX) | 25 | **903** | 9.9 | 9 | 7 | 222,921 | — |
-| [Hunter Henry](/dynasty-value-hunter-henry/) (NE) | 31 | **613** | 9.9 | 8.9 | 8.9 | 101,811 | — |
-| [Mike Gesicki](/dynasty-value-mike-gesicki/) (CIN) | 31 | **258** | 9.8 | 10 | 9.4 | 183,516 | — |
+| Hunter Henry (NE) | 31 | **613** | 9.9 | 8.9 | 8.9 | 101,811 | — |
+| Mike Gesicki (CIN) | 31 | **258** | 9.8 | 10 | 9.4 | 183,516 | — |
 | [Pat Freiermuth](/dynasty-value-pat-freiermuth/) (PIT) | 28 | **319** | 8.9 | 9.9 | 6.2 | — | — |
 | [Chig Okonkwo](/dynasty-value-chig-okonkwo/) (WAS) | 27 | **363** | 8.7 | 7.3 | 7.1 | — | Questionable |
 | [Kyle Pitts Sr.](/dynasty-value-kyle-pitts-sr/) (ATL) | 26 | **1,276** | 8.6 | 7.9 | 7 | 46,774 | — |
