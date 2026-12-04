@@ -44,13 +44,13 @@ The rule is simple. **Backed** means a Week 9 projection of 8 points or more. **
 | [Kyle Williams](/start-or-sit-kyle-williams/) | WR / NE | 91K | 139K | 2.9 | 6 (2 wk) | 4.8 | 4.5 |
 | [Chris Rodriguez Jr.](/start-or-sit-chris-rodriguez-jr/) | RB / JAX | 88K | 187K | 5.1 | 16.2 (3 wk) | 6.2 | 6.8 |
 | [Elic Ayomanor](/start-or-sit-elic-ayomanor/) | WR / TEN | 79K | 254K | — | 13 (2 wk) | 5 | 5 |
-| [Elijah Mitchell](/start-or-sit-elijah-mitchell/) | RB / PHI | 76K | 382K | 0.6 | 1.1 (2 wk) | 7.1 | 7.1 |
+| Elijah Mitchell | RB / PHI | 76K | 382K | 0.6 | 1.1 (2 wk) | 7.1 | 7.1 |
 | [Darius Cooper](/start-or-sit-darius-cooper/) | WR / PHI | 70K | 173K | 2.5 | 5.2 (2 wk) | 6.6 | 2.8 |
 | [Jadarian Price](/start-or-sit-jadarian-price/) | RB / SEA | 63K | 173K | 5.7 | 11.3 (2 wk) | 4.7 | 4.7 |
 
 These 12 players pulled 1.75M adds in 24 hours. The 6 backed players pulled 1.12M. That is the gap this piece is about.
 
-**Three names say it loudest.** [Adonai Mitchell](/start-or-sit-adonai-mitchell/) is the most-added of the group with 440K adds in 24 hours, a projection of 4.1 and 4 games played. [Seth McGowan](/start-or-sit-seth-mcgowan/) has the biggest 72-hour total, 537K, with a projection of 5.3 and 2.7 PPG over 8 games. [Elijah Mitchell](/start-or-sit-elijah-mitchell/) is projected at 0.6, the lowest projection on the list, and has played 2 games.
+**Three names say it loudest.** [Adonai Mitchell](/start-or-sit-adonai-mitchell/) is the most-added of the group with 440K adds in 24 hours, a projection of 4.1 and 4 games played. [Seth McGowan](/start-or-sit-seth-mcgowan/) has the biggest 72-hour total, 537K, with a projection of 5.3 and 2.7 PPG over 8 games. Elijah Mitchell is projected at 0.6, the lowest projection on the list, and has played 2 games.
 
 **Missing projections.** Gardner Minshew II and [Elic Ayomanor](/start-or-sit-elic-ayomanor/) have no Week 9 projection in our data. [Elic Ayomanor](/start-or-sit-elic-ayomanor/) has 79K adds, 5 PPG and a next-three sum covering 2 weeks.
 
