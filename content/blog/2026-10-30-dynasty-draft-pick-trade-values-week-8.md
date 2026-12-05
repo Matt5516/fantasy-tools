@@ -62,7 +62,7 @@ The calculator's rule: your best piece counts 100%, the second 75%, the third 55
 |---|---|---|---|---|
 | 1QB | 2027 Early 1st | [Joe Burrow](/dynasty-value-joe-burrow/) (QB, 29) | 4,182 vs 4,185 | 0.1% |
 | 1QB | 2027 Mid 1st | [Quinshon Judkins](/dynasty-value-quinshon-judkins/) (RB, 23) | 1,864 vs 1,894 | 1.6% |
-| 1QB | 2027 Late 1st | [Kyler Murray](/dynasty-value-kyler-murray/) (QB, 29) | 858 vs 856 | 0.2% |
+| 1QB | 2027 Late 1st | Kyler Murray (QB, 29) | 858 vs 856 | 0.2% |
 | 1QB | 2028 1st | [Travis Kelce](/dynasty-value-travis-kelce/) (TE, 37) | 1,507 vs 1,543 | 2.3% |
 | 1QB | 2027 Late 1st + 2027 Early 2nd | [Josh Downs](/dynasty-value-josh-downs/) (WR, 25) | 1,171 vs 1,146 | 2.1% |
 | 1QB | 2027 Early 1st + 2027 Late 1st | [Tee Higgins](/dynasty-value-tee-higgins/) (WR, 27) | 4,826 vs 4,836 | 0.2% |

@@ -18,7 +18,7 @@ The rule is simple. **Projection-backed** means healthy with a Week 7 projection
 
 | Player | Pos / team | Adds 24h | Week 7 proj | Next 3 wks | Season PPG | Last 3 PPG | Status |
 |---|---|---|---|---|---|---|---|
-| [Kyler Murray](/dynasty-value-kyler-murray/) | QB / MIN | 99K | 17.8 | 53.4 (3 wk) | 10.4 | 13.4 | Active |
+| Kyler Murray | QB / MIN | 99K | 17.8 | 53.4 (3 wk) | 10.4 | 13.4 | Active |
 | [C.J. Stroud](/dynasty-value-c-j-stroud/) | QB / HOU | 261K | 17.3 | 33.8 (2 wk) | 18.9 | 22.3 | Active |
 | [Tyler Shough](/dynasty-value-tyler-shough/) | QB / NO | 57K | 15.9 | 31.8 (2 wk) | 19.5 | 14.2 | Active |
 | [Kirk Cousins](/dynasty-value-kirk-cousins/) | QB / LV | 68K | 15.8 | 49.8 (3 wk) | 19.3 | 18.3 | Active |
@@ -28,7 +28,7 @@ The rule is simple. **Projection-backed** means healthy with a Week 7 projection
 
 "Next 3 wks" is the sum of the projections we have, and the number in parentheses is how many weeks that covers. Where it says 2 wk, the third week has no projection, so the sum is short.
 
-**Quarterbacks.** 5 of the 6 quarterbacks on the list are backed. That is a lot of quarterback traffic. [Kyler Murray](/dynasty-value-kyler-murray/) is the clearest case. He is projected for 17.8 this week against a 10.4 season average over 4 games, the widest gap between projection and season PPG on this list. His next-three sum, 53.4, is the biggest of the seven. [C.J. Stroud](/dynasty-value-c-j-stroud/) has the best last-three number of the group at 22.3. [Tyler Shough](/dynasty-value-tyler-shough/) and [Kirk Cousins](/dynasty-value-kirk-cousins/) are projected at 15.9 and 15.8. Tanner McKee is 13.9 on a single game of data, so treat him as the thinnest of the five. In a one-quarterback league you need one of these, not five.
+**Quarterbacks.** 5 of the 6 quarterbacks on the list are backed. That is a lot of quarterback traffic. Kyler Murray is the clearest case. He is projected for 17.8 this week against a 10.4 season average over 4 games, the widest gap between projection and season PPG on this list. His next-three sum, 53.4, is the biggest of the seven. [C.J. Stroud](/dynasty-value-c-j-stroud/) has the best last-three number of the group at 22.3. [Tyler Shough](/dynasty-value-tyler-shough/) and [Kirk Cousins](/dynasty-value-kirk-cousins/) are projected at 15.9 and 15.8. Tanner McKee is 13.9 on a single game of data, so treat him as the thinnest of the five. In a one-quarterback league you need one of these, not five.
 
 **Wide receivers.** [Omar Cooper](/dynasty-value-omar-cooper-jr/) is the most-added player on the list by a mile: 1.26M adds in 24 hours, more than three times the next name. The projection is 10 and he has played 2 games, so the sample is tiny. The add is justified, the panic is not. [His Week 7 start/sit page](/start-or-sit-omar-cooper-jr/) has the tiers. [Tre Tucker](/dynasty-value-tre-tucker/) is the quieter play at 9.1 projected and 14.2 over his last three.
 

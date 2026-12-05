@@ -18,7 +18,7 @@ The rule is simple. **Projection-backed** means a Week 8 projection of 9 points 
 
 | Player | Pos / team | Adds 24h | Adds 72h | Week 8 proj | Next 3 wks | Season PPG | Last 3 PPG |
 |---|---|---|---|---|---|---|---|
-| [Kyler Murray](/dynasty-value-kyler-murray/) | QB / MIN | 104K | 257K | 18.4 | 51 (3 wk) | 11.1 | 14.5 |
+| Kyler Murray | QB / MIN | 104K | 257K | 18.4 | 51 (3 wk) | 11.1 | 14.5 |
 | [Kirk Cousins](/dynasty-value-kirk-cousins/) | QB / LV | 72K | 138K | 17.5 | 49.7 (3 wk) | 19.5 | 17.5 |
 | [Bo Nix](/dynasty-value-bo-nix/) | QB / DEN | 82K | 180K | 14.6 | 29.8 (2 wk) | 14.1 | 12.9 |
 | [Chris Godwin Jr.](/dynasty-value-chris-godwin-jr/) | WR / TB | 104K | 460K | 10.4 | 21.1 (2 wk) | 7.6 | 7.1 |

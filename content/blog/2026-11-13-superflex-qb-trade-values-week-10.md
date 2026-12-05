@@ -42,7 +42,7 @@ Brock Purdy lost ground among the elite. He was sixth overall on Nov 7 and is te
 | Aaron Rodgers | PIT | **528** | +352 | 2,084 | +1,336 (+178.6%) | 122 to 74 | Active |
 | [C.J. Stroud](/dynasty-value-c-j-stroud/) | HOU | **2,118** | +241 | 5,599 | +1,136 (+25.5%) | 32 to 20 | Active |
 | Jacoby Brissett | BAL | 115 | -1,025 | 473 | -2,029 (-81.1%) | 68 to 151 | Active |
-| [Kyler Murray](/dynasty-value-kyler-murray/) | MIN | **286** | -469 | 1,143 | -1,493 (-56.6%) | 64 to 102 | Doubtful |
+| Kyler Murray | MIN | **286** | -469 | 1,143 | -1,493 (-56.6%) | 64 to 102 | Doubtful |
 | [Fernando Mendoza](/dynasty-value-fernando-mendoza/) | LV | **479** | -385 | 1,777 | -1,175 (-39.8%) | 54 to 81 | Active |
 | Kirk Cousins | MIN | 153 | -350 | 630 | -1,019 (-61.8%) | 89 to 132 | Active |
 

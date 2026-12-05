@@ -61,7 +61,7 @@ The gap is the extra value the second QB slot adds. These are the five biggest m
 | Player | 1QB value | Superflex value | Premium | Extra value in superflex |
 |---|---|---|---|---|
 | [Sam Darnold](/dynasty-value-sam-darnold/) | **559** | 2,272 | 4.1x | +1,713 |
-| [Kyler Murray](/dynasty-value-kyler-murray/) | **755** | 2,636 | 3.5x | +1,881 |
+| Kyler Murray | **755** | 2,636 | 3.5x | +1,881 |
 | [Fernando Mendoza](/dynasty-value-fernando-mendoza/) | **864** | 2,952 | 3.4x | +2,088 |
 | [Bo Nix](/dynasty-value-bo-nix/) | **969** | 3,274 | 3.4x | +2,305 |
 | [Malik Willis](/dynasty-value-malik-willis/) | **832** | 2,771 | 3.3x | +1,939 |
