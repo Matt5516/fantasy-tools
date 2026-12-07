@@ -45,7 +45,7 @@ Taken from the top 40 backs by value today. Rank is RB rank now, with the Nov 27
 | [D'Andre Swift](/dynasty-value-d-andre-swift/) (CHI) | 27 | 16 (21) | **3,622** | +964 (+36.3%) | 17.7 | 14.7 | sell flag |
 | [Blake Corum](/dynasty-value-blake-corum/) (LAR) | 26 | 21 (31) | **1,953** | +962 (+97.1%) | 13.1 | 20.8 | sell flag |
 | [Chuba Hubbard](/dynasty-value-chuba-hubbard/) (CAR) | 27 | 12 (18) | **4,161** | +909 (+28.0%) | 22.8 | 34.7 | sell flag |
-| [Chris Rodriguez Jr.](/dynasty-value-chris-rodriguez-jr/) (JAX) | 27 | 31 (47) | **1,046** | +828 (+379.8%) | 7.4 | 9.1 | sell flag |
+| Chris Rodriguez Jr. (JAX) | 27 | 31 (47) | **1,046** | +828 (+379.8%) | 7.4 | 9.1 | sell flag |
 | [Emmett Johnson](/dynasty-value-emmett-johnson/) (KC) | 23 | 37 (15) | **777** | -2,616 (-77.1%) | 12.2 | 16.6 | — |
 | [Cam Skattebo](/dynasty-value-cam-skattebo/) (NYG) | 24 | 27 (16) | **1,374** | -1,999 (-59.3%) | 11.1 | 13.4 | Questionable, buy flag |
 | [Saquon Barkley](/dynasty-value-saquon-barkley/) (PHI) | 29 | 26 (19) | **1,490** | -1,536 (-50.8%) | 8.1 | 7.5 | Questionable, buy flag |

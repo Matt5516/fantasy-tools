@@ -45,7 +45,7 @@ These are QBs worth 1,000 or more in superflex on either day. The table shows th
 | [Joe Milton](/dynasty-value-joe-milton/) | PHI | 26 | **707** | +566 | 2,089 | +1,516 (+264.6%) | 135 to 75 | Active |
 | [Dak Prescott](/dynasty-value-dak-prescott/) | DAL | 33 | **1,383** | -943 | 4,386 | -1,361 (-23.7%) | 22 to 33 | Active |
 | [J.J. McCarthy](/dynasty-value-j-j-mccarthy/) | NYG | 23 | **388** | -480 | 1,489 | -1,091 (-42.3%) | 62 to 93 | Active |
-| [Deshaun Watson](/dynasty-value-deshaun-watson/) | CLE | 31 | **235** | -320 | 956 | -1,008 (-51.3%) | 83 to 109 | IR |
+| Deshaun Watson | CLE | 31 | **235** | -320 | 956 | -1,008 (-51.3%) | 83 to 109 | IR |
 | [Tyler Shough](/dynasty-value-tyler-shough/) | NO | 27 | **882** | -311 | 3,131 | -997 (-24.2%) | 41 to 53 | Out |
 
 Sam Darnold is the biggest riser at +1,852 (+85.8%), from 2,159 to 4,011, which moves him from 78th to 42nd overall. Michael Penix Jr. is next at +1,800 and Cam Ward added 1,563. Joe Milton gained 1,516.
