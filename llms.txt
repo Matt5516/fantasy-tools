@@ -94,55 +94,55 @@ Data as of December 8, 2026. Each player has a dynasty value page at https://dyn
 
 ### Top player value pages
 - [Jaxon Smith-Njigba dynasty value](https://dynastymath.com/dynasty-value-jaxon-smith-njigba/): #1 1QB, 10,160
-- [Ja'Marr Chase dynasty value](https://dynastymath.com/dynasty-value-ja-marr-chase/): #2 1QB, 9,576
-- [Jahmyr Gibbs dynasty value](https://dynastymath.com/dynasty-value-jahmyr-gibbs/): #3 1QB, 9,465
+- [Jahmyr Gibbs dynasty value](https://dynastymath.com/dynasty-value-jahmyr-gibbs/): #2 1QB, 9,465
+- [Ja'Marr Chase dynasty value](https://dynastymath.com/dynasty-value-ja-marr-chase/): #3 1QB, 9,442
 - [Amon-Ra St. Brown dynasty value](https://dynastymath.com/dynasty-value-amon-ra-st-brown/): #4 1QB, 9,416
-- [CeeDee Lamb dynasty value](https://dynastymath.com/dynasty-value-ceedee-lamb/): #5 1QB, 9,032
+- [CeeDee Lamb dynasty value](https://dynastymath.com/dynasty-value-ceedee-lamb/): #5 1QB, 9,166
 - [Puka Nacua dynasty value](https://dynastymath.com/dynasty-value-puka-nacua/): #6 1QB, 8,992
-- [Bijan Robinson dynasty value](https://dynastymath.com/dynasty-value-bijan-robinson/): #7 1QB, 8,711
-- [Kenneth Walker III dynasty value](https://dynastymath.com/dynasty-value-kenneth-walker-iii/): #8 1QB, 8,679
+- [Kenneth Walker III dynasty value](https://dynastymath.com/dynasty-value-kenneth-walker-iii/): #7 1QB, 8,679
+- [Bijan Robinson dynasty value](https://dynastymath.com/dynasty-value-bijan-robinson/): #8 1QB, 8,601
 - [Justin Jefferson dynasty value](https://dynastymath.com/dynasty-value-justin-jefferson/): #9 1QB, 8,250
 - [James Cook III dynasty value](https://dynastymath.com/dynasty-value-james-cook-iii/): #10 1QB, 6,613
 - [Zay Flowers dynasty value](https://dynastymath.com/dynasty-value-zay-flowers/): #11 1QB, 6,507
-- [Ashton Jeanty dynasty value](https://dynastymath.com/dynasty-value-ashton-jeanty/): #12 1QB, 6,438
-- [Luther Burden III dynasty value](https://dynastymath.com/dynasty-value-luther-burden-iii/): #13 1QB, 6,164
-- [Bucky Irving dynasty value](https://dynastymath.com/dynasty-value-bucky-irving/): #14 1QB, 6,106
+- [Ashton Jeanty dynasty value](https://dynastymath.com/dynasty-value-ashton-jeanty/): #12 1QB, 6,445
+- [Matthew Golden dynasty value](https://dynastymath.com/dynasty-value-matthew-golden/): #13 1QB, 6,209
+- [Bucky Irving dynasty value](https://dynastymath.com/dynasty-value-bucky-irving/): #14 1QB, 6,157
 - [Brock Bowers dynasty value](https://dynastymath.com/dynasty-value-brock-bowers/): #15 1QB, 6,073
-- [Tetairoa McMillan dynasty value](https://dynastymath.com/dynasty-value-tetairoa-mcmillan/): #16 1QB, 5,985
-- [Trey McBride dynasty value](https://dynastymath.com/dynasty-value-trey-mcbride/): #17 1QB, 5,876
-- [Nico Collins dynasty value](https://dynastymath.com/dynasty-value-nico-collins/): #18 1QB, 5,875
-- [Malik Nabers dynasty value](https://dynastymath.com/dynasty-value-malik-nabers/): #19 1QB, 5,827
-- [Drake London dynasty value](https://dynastymath.com/dynasty-value-drake-london/): #20 1QB, 5,815
-- [Carnell Tate dynasty value](https://dynastymath.com/dynasty-value-carnell-tate/): #21 1QB, 5,802
-- [Christian McCaffrey dynasty value](https://dynastymath.com/dynasty-value-christian-mccaffrey/): #22 1QB, 5,784
-- [Jeremiyah Love dynasty value](https://dynastymath.com/dynasty-value-jeremiyah-love/): #23 1QB, 5,715
-- [Christian Watson dynasty value](https://dynastymath.com/dynasty-value-christian-watson/): #24 1QB, 5,674
-- [Matthew Golden dynasty value](https://dynastymath.com/dynasty-value-matthew-golden/): #25 1QB, 5,659
-- [Josh Allen dynasty value](https://dynastymath.com/dynasty-value-josh-allen/): #26 1QB, 5,559
-- [Jonathan Taylor dynasty value](https://dynastymath.com/dynasty-value-jonathan-taylor/): #27 1QB, 5,539
-- [Tee Higgins dynasty value](https://dynastymath.com/dynasty-value-tee-higgins/): #28 1QB, 5,480
-- [Chris Olave dynasty value](https://dynastymath.com/dynasty-value-chris-olave/): #29 1QB, 5,368
-- [DeVonta Smith dynasty value](https://dynastymath.com/dynasty-value-devonta-smith/): #30 1QB, 5,274
-- [Caleb Williams dynasty value](https://dynastymath.com/dynasty-value-caleb-williams/): #31 1QB, 4,991
-- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #32 1QB, 4,965
-- [Parker Washington dynasty value](https://dynastymath.com/dynasty-value-parker-washington/): #33 1QB, 4,963
-- [George Pickens dynasty value](https://dynastymath.com/dynasty-value-george-pickens/): #34 1QB, 4,844
-- [Chuba Hubbard dynasty value](https://dynastymath.com/dynasty-value-chuba-hubbard/): #35 1QB, 4,733
+- [Tetairoa McMillan dynasty value](https://dynastymath.com/dynasty-value-tetairoa-mcmillan/): #16 1QB, 6,042
+- [Malik Nabers dynasty value](https://dynastymath.com/dynasty-value-malik-nabers/): #17 1QB, 6,013
+- [Christian Watson dynasty value](https://dynastymath.com/dynasty-value-christian-watson/): #18 1QB, 5,968
+- [Trey McBride dynasty value](https://dynastymath.com/dynasty-value-trey-mcbride/): #19 1QB, 5,876
+- [Nico Collins dynasty value](https://dynastymath.com/dynasty-value-nico-collins/): #20 1QB, 5,875
+- [Drake London dynasty value](https://dynastymath.com/dynasty-value-drake-london/): #21 1QB, 5,815
+- [Carnell Tate dynasty value](https://dynastymath.com/dynasty-value-carnell-tate/): #22 1QB, 5,802
+- [Christian McCaffrey dynasty value](https://dynastymath.com/dynasty-value-christian-mccaffrey/): #23 1QB, 5,752
+- [Jeremiyah Love dynasty value](https://dynastymath.com/dynasty-value-jeremiyah-love/): #24 1QB, 5,707
+- [Josh Allen dynasty value](https://dynastymath.com/dynasty-value-josh-allen/): #25 1QB, 5,559
+- [Jonathan Taylor dynasty value](https://dynastymath.com/dynasty-value-jonathan-taylor/): #26 1QB, 5,539
+- [DeVonta Smith dynasty value](https://dynastymath.com/dynasty-value-devonta-smith/): #27 1QB, 5,538
+- [Tee Higgins dynasty value](https://dynastymath.com/dynasty-value-tee-higgins/): #28 1QB, 5,367
+- [Chris Olave dynasty value](https://dynastymath.com/dynasty-value-chris-olave/): #29 1QB, 5,182
+- [Luther Burden III dynasty value](https://dynastymath.com/dynasty-value-luther-burden-iii/): #30 1QB, 5,168
+- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #31 1QB, 5,157
+- [Caleb Williams dynasty value](https://dynastymath.com/dynasty-value-caleb-williams/): #32 1QB, 4,991
+- [Parker Washington dynasty value](https://dynastymath.com/dynasty-value-parker-washington/): #33 1QB, 4,933
+- [George Pickens dynasty value](https://dynastymath.com/dynasty-value-george-pickens/): #34 1QB, 4,880
+- [Chuba Hubbard dynasty value](https://dynastymath.com/dynasty-value-chuba-hubbard/): #35 1QB, 4,824
 - [Drake Maye dynasty value](https://dynastymath.com/dynasty-value-drake-maye/): #36 1QB, 4,583
-- [Joe Burrow dynasty value](https://dynastymath.com/dynasty-value-joe-burrow/): #37 1QB, 4,309
-- [Rome Odunze dynasty value](https://dynastymath.com/dynasty-value-rome-odunze/): #38 1QB, 4,097
-- [Brock Purdy dynasty value](https://dynastymath.com/dynasty-value-brock-purdy/): #39 1QB, 4,089
-- [Colston Loveland dynasty value](https://dynastymath.com/dynasty-value-colston-loveland/): #40 1QB, 4,086
-- [De'Von Achane dynasty value](https://dynastymath.com/dynasty-value-de-von-achane/): #41 1QB, 4,078
-- [Breece Hall dynasty value](https://dynastymath.com/dynasty-value-breece-hall/): #42 1QB, 3,902
-- [Jameson Williams dynasty value](https://dynastymath.com/dynasty-value-jameson-williams/): #43 1QB, 3,796
-- [Patrick Mahomes dynasty value](https://dynastymath.com/dynasty-value-patrick-mahomes/): #44 1QB, 3,710
-- [Emeka Egbuka dynasty value](https://dynastymath.com/dynasty-value-emeka-egbuka/): #45 1QB, 3,648
-- [Bhayshul Tuten dynasty value](https://dynastymath.com/dynasty-value-bhayshul-tuten/): #46 1QB, 3,646
-- [Javonte Williams dynasty value](https://dynastymath.com/dynasty-value-javonte-williams/): #47 1QB, 3,635
-- [D'Andre Swift dynasty value](https://dynastymath.com/dynasty-value-d-andre-swift/): #48 1QB, 3,615
-- [Sam LaPorta dynasty value](https://dynastymath.com/dynasty-value-sam-laporta/): #49 1QB, 3,486
-- [Lamar Jackson dynasty value](https://dynastymath.com/dynasty-value-lamar-jackson/): #50 1QB, 3,285
+- [Brock Purdy dynasty value](https://dynastymath.com/dynasty-value-brock-purdy/): #37 1QB, 4,171
+- [Rome Odunze dynasty value](https://dynastymath.com/dynasty-value-rome-odunze/): #38 1QB, 4,169
+- [Colston Loveland dynasty value](https://dynastymath.com/dynasty-value-colston-loveland/): #39 1QB, 4,086
+- [De'Von Achane dynasty value](https://dynastymath.com/dynasty-value-de-von-achane/): #40 1QB, 4,078
+- [Joe Burrow dynasty value](https://dynastymath.com/dynasty-value-joe-burrow/): #41 1QB, 4,055
+- [Breece Hall dynasty value](https://dynastymath.com/dynasty-value-breece-hall/): #42 1QB, 3,943
+- [Patrick Mahomes dynasty value](https://dynastymath.com/dynasty-value-patrick-mahomes/): #43 1QB, 3,710
+- [Emeka Egbuka dynasty value](https://dynastymath.com/dynasty-value-emeka-egbuka/): #44 1QB, 3,648
+- [C.J. Stroud dynasty value](https://dynastymath.com/dynasty-value-c-j-stroud/): #45 1QB, 3,513
+- [Jameson Williams dynasty value](https://dynastymath.com/dynasty-value-jameson-williams/): #46 1QB, 3,410
+- [Bhayshul Tuten dynasty value](https://dynastymath.com/dynasty-value-bhayshul-tuten/): #47 1QB, 3,390
+- [Lamar Jackson dynasty value](https://dynastymath.com/dynasty-value-lamar-jackson/): #48 1QB, 3,285
+- [Rashee Rice dynasty value](https://dynastymath.com/dynasty-value-rashee-rice/): #49 1QB, 3,235
+- [Ladd McConkey dynasty value](https://dynastymath.com/dynasty-value-ladd-mcconkey/): #50 1QB, 3,225
 
 ## Blog (data-driven articles by DynastyMath Staff)
 - [Blog index](https://dynastymath.com/blog/) · [RSS feed](https://dynastymath.com/blog/feed.xml)
