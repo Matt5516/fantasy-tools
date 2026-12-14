@@ -215,7 +215,7 @@ if WEEK:
               f'Week {WEEK} fantasy football start/sit cheat sheet for QB, RB, WR and TE: must-starts, flex plays and sits from PPR projections. Updated {genh}.',
               f'Week {WEEK} start/sit cheat sheet', f'Every position on one page, sorted by Week {WEEK} PPR projection. Numbers are projected PPR points.',
               f'Highest Week {WEEK} projections: <strong>{E(top[0]["n"])}</strong> ({top[0]["proj"]["ppr"]}), {E(top[1]["n"])} and {E(top[2]["n"])}. Players ruled out are left off.',
-              secs + f'<p class="hint">Projections from Sleeper’s public API, updated {genh}. Check injury news before kickoff (<a href="../injury-report/">injury report</a>). Stuck between two guys? <a href="../start-sit/">Compare them in the start/sit tool</a>.</p>',
+              secs + f'<p class="hint">Projections from Sleeper’s public API, updated {genh}. Check injury news before kickoff (<a href="../injury-report/">injury report</a>). Stuck between two guys? <a href="../start-sit/">Compare them in the start/sit tool</a>. Playing superflex? See the <a href="../week-{WEEK}-superflex-rankings/">Week {WEEK} superflex rankings</a>.</p>',
               cta=('Compare two players', ''), cta_text='Who should I start? Compare up to 4 players.', featured=True)
         for w in range(1, WEEK):
             d = ROOT / f'week-{w}-start-sit'; d.mkdir(exist_ok=True); OLDWEEKS.append(d.name)
@@ -441,19 +441,19 @@ if FPA_D and len(FPA_D['teams']) >= 28 and PFS_D and len(PFS_D['teams']) >= 28:
 # Rolls with the same WEEK as week-N-start-sit; older weeks become redirect stubs. Data: Sleeper weekly projections (data/players.json: players, kd, opp).
 import rankings as RK
 FIRST_RANK_WEEK = 7
-RK_KEYS = ['qb', 'rb', 'wr', 'te', 'flex', 'kicker', 'defense']
+RK_KEYS = ['qb', 'rb', 'wr', 'te', 'flex', 'superflex', 'kicker', 'defense']
 OPP = D.get('opp') or None
 KD = D.get('kd') or []
 RK_SLUGS = {}
 def _rk_pool(key):
     if key == 'kicker': return [k for k in KD if k['pos'] == 'K']
     if key == 'defense': return [k for k in KD if k['pos'] == 'DEF']
-    return [p for p in players if p['pos'] in (('RB', 'WR', 'TE') if key == 'flex' else (key.upper(),))]
-RK_N = {'qb': 24, 'rb': 40, 'wr': 50, 'te': 24, 'flex': 60, 'kicker': 24, 'defense': 32}
-RK_NAME = {'qb': ('QB', 'quarterbacks'), 'rb': ('RB', 'running backs'), 'wr': ('WR', 'wide receivers'), 'te': ('TE', 'tight ends'), 'flex': ('Flex', 'flex plays (RB, WR and TE)'), 'kicker': ('Kicker', 'kickers'), 'defense': ('Defense', 'team defenses')}
+    return [p for p in players if p['pos'] in (('RB', 'WR', 'TE') if key == 'flex' else ('QB', 'RB', 'WR', 'TE') if key == 'superflex' else (key.upper(),))]
+RK_N = {'qb': 24, 'rb': 40, 'wr': 50, 'te': 24, 'flex': 60, 'superflex': 80, 'kicker': 24, 'defense': 32}
+RK_NAME = {'qb': ('QB', 'quarterbacks'), 'rb': ('RB', 'running backs'), 'wr': ('WR', 'wide receivers'), 'te': ('TE', 'tight ends'), 'flex': ('Flex', 'flex plays (RB, WR and TE)'), 'superflex': ('Superflex', 'superflex plays (QB, RB, WR and TE)'), 'kicker': ('Kicker', 'kickers'), 'defense': ('Defense', 'team defenses')}
 RK_ROS = {'qb': 'rest-of-season-qb-rankings', 'rb': 'rest-of-season-rb-rankings', 'wr': 'rest-of-season-wr-rankings', 'te': 'rest-of-season-te-rankings', 'flex': 'rest-of-season-rankings'}
 def _rk_title(key):
-    return {'flex': f'Week {WEEK} Flex Rankings (PPR) {SEASON}: Best RB, WR, TE Plays', 'kicker': f'Week {WEEK} Kicker Rankings {SEASON}: Fantasy Football K Projections',
+    return {'flex': f'Week {WEEK} Flex Rankings (PPR) {SEASON}: Best RB, WR, TE Plays', 'superflex': f'Week {WEEK} Superflex Rankings (PPR) {SEASON}: QB, RB, WR, TE Together', 'kicker': f'Week {WEEK} Kicker Rankings {SEASON}: Fantasy Football K Projections',
             'defense': f'Week {WEEK} Defense Rankings {SEASON}: D/ST Streamers and Projections'}.get(key, f'Week {WEEK} {RK_NAME[key][0]} Rankings (PPR) {SEASON}: Fantasy Football Projections')
 BYE_TEAMS = sorted({p['team'] for p in players if p.get('team')} - set(OPP)) if OPP else []
 def rk_block(pre, current=None):
@@ -468,9 +468,9 @@ if WEEK:
         if len(rows) < (8 if kd_page else 12): continue
         slug = f'week-{WEEK}-{key}-rankings'; RK_SLUGS[key] = slug
         vals = [p['proj']['ppr'] for p in rows]; brk = RK.tier_breaks(vals); tn = RK.tier_numbers(len(rows), brk); groups = RK.tier_groups(len(rows), brk)
-        word = {'qb': 'QBs', 'rb': 'RBs', 'wr': 'WRs', 'te': 'TEs', 'flex': 'flex plays', 'kicker': 'kickers', 'defense': 'defenses'}[key]
+        word = {'qb': 'QBs', 'rb': 'RBs', 'wr': 'WRs', 'te': 'TEs', 'flex': 'flex plays', 'superflex': 'superflex plays', 'kicker': 'kickers', 'defense': 'defenses'}[key]
         def nm(p): return ss_link(p) if (not kd_page and p['id'] in SS) else E(p['n'])
-        head = '<th scope="col">#</th><th scope="col" style="text-align:left">Player</th>' + ('<th scope="col">Pos</th>' if key == 'flex' else '') + '<th scope="col">Team</th>' + ('<th scope="col">Opp</th>' if OPP else '')
+        head = '<th scope="col">#</th><th scope="col" style="text-align:left">Player</th>' + ('<th scope="col">Pos</th>' if key in ('flex', 'superflex') else '') + '<th scope="col">Team</th>' + ('<th scope="col">Opp</th>' if OPP else '')
         if key == 'defense': head += '<th scope="col">Proj pts</th><th scope="col">Pts allowed</th><th scope="col">Sacks</th><th scope="col">Takeaways</th>'
         elif key == 'kicker': head += '<th scope="col">Proj pts</th><th scope="col">FG made</th><th scope="col">XP made</th>'
         else: head += '<th scope="col">PPR</th><th scope="col">Half</th><th scope="col">Std</th>'
@@ -478,7 +478,7 @@ if WEEK:
         trs = ''
         for i, p in enumerate(rows):
             pj = p['proj']; x = p.get('x') or {}
-            cells = f'<td>{i+1}</td><td style="text-align:left">{nm(p)}</td>' + (f'<td>{tag(p["pos"])}</td>' if key == 'flex' else '') + f'<td>{E(p.get("team") or "FA")}</td>' + (f'<td>{E(RK.opp_label(OPP, p.get("team")))}</td>' if OPP else '')
+            cells = f'<td>{i+1}</td><td style="text-align:left">{nm(p)}</td>' + (f'<td>{tag(p["pos"])}</td>' if key in ('flex', 'superflex') else '') + f'<td>{E(p.get("team") or "FA")}</td>' + (f'<td>{E(RK.opp_label(OPP, p.get("team")))}</td>' if OPP else '')
             if key == 'defense': cells += f'<td><b>{RK.fmt_pts(pj["ppr"])}</b></td><td>{RK.fmt_pts(x.get("pa"))}</td><td>{RK.fmt_pts(x.get("sk"))}</td><td>{RK.fmt_pts(x.get("to"))}</td>'
             elif key == 'kicker': cells += f'<td><b>{RK.fmt_pts(pj["ppr"])}</b></td><td>{RK.fmt_pts(x.get("fgm"))}</td><td>{RK.fmt_pts(x.get("xpm"))}</td>'
             else: cells += f'<td><b>{RK.fmt_pts(pj["ppr"])}</b></td><td>{RK.fmt_pts(pj.get("half"))}</td><td>{RK.fmt_pts(pj.get("std"))}</td>'
@@ -491,9 +491,12 @@ if WEEK:
             tier_li += f'<li><strong>Tier {t + 1}</strong> ({rng}): {shown}</li>'
         top3 = rows[:3]; t1 = rows[0]
         ans = f'Top 3 {word} in Week {WEEK}: <strong>{E(t1["n"])}</strong> ({RK.fmt_pts(vals[0])} projected points), {E(rows[1]["n"])} ({RK.fmt_pts(vals[1])}) and {E(rows[2]["n"])} ({RK.fmt_pts(vals[2])}).'
-        if key == 'defense':
+        if key == 'superflex':
+            nqb = sum(1 for p in rows[:24] if p['pos'] == 'QB')
+            ans = f'Top Week {WEEK} superflex plays: <strong>{E(t1["n"])}</strong> ({RK.fmt_pts(vals[0])} projected points), {E(rows[1]["n"])} ({RK.fmt_pts(vals[1])}) and {E(rows[2]["n"])} ({RK.fmt_pts(vals[2])}). {nqb} of the top 24 are QBs. In superflex you can start a second QB, so QBs are ranked with everyone else. Points are PPR; half-PPR and standard are in the table.'
+        elif key == 'defense':
             soft = min(rows, key=lambda p: ((p.get('x') or {}).get('pa', 99), p['n'])); ans += f' Lowest projected points allowed: {E(soft["n"])} ({RK.fmt_pts(soft["x"]["pa"])}).'
-        elif not kd_page: ans += ' Points are PPR; half-PPR and standard are in the table.'
+        elif key != 'superflex' and not kd_page: ans += ' Points are PPR; half-PPR and standard are in the table.'
         qas = [(f'Who are the top {word} in Week {WEEK}?', f'{RK.top_names(top3)} are the top three {word} in Week {WEEK}, projected for {", ".join(RK.fmt_pts(v) for v in vals[:3])} points in that order (as of {genh}).')]
         if kd_page:
             qas.append((f'How are Week {WEEK} {word} ranked?', 'By projected fantasy points in Sleeper’s standard weekly projections. ' + ('Defense points come from projected sacks, takeaways and points allowed.' if key == 'defense' else 'Kicker points come from projected field goals and extra points.') + ' Scoring for K and D/ST is the same in PPR, half-PPR and standard.'))
@@ -507,6 +510,9 @@ if WEEK:
         others = rk_block('../', key)
         links = [f'<a href="../start-sit/">start/sit tool</a>', f'<a href="../week-{WEEK}-start-sit/">Week {WEEK} start/sit cheat sheet</a>']
         if (ROOT / WAIVER_SLUG).exists(): links.append(f'<a href="../{WAIVER_SLUG}/">Week {WEEK} waiver wire</a>')
+        if key in ('qb', 'flex') and 'superflex' in RK_SLUGS: links.append(f'<a href="../{RK_SLUGS["superflex"]}/">Week {WEEK} superflex rankings</a>')
+        if key == 'superflex':
+            links += [f'<a href="../{RK_SLUGS[k]}/">Week {WEEK} {RK_NAME[k][0]} rankings</a>' for k in ('flex', 'qb') if k in RK_SLUGS] + ['<a href="../dynasty-rankings-superflex/">dynasty superflex rankings</a>']
         if key in RK_ROS: links.append(f'<a href="../{RK_ROS[key]}/">rest of season {lab if key != "flex" else "RB, WR and TE"} rankings</a>')
         if key in SSPOS: links.append(f'<a href="../start-sit-{key}/">Week {WEEK} {lab} start/sit rankings</a>')
         links.append('<a href="../start-or-sit-players/">start or sit by player</a>')
@@ -519,11 +525,11 @@ if WEEK:
         write(slug, 'Weekly rankings', f'Week {WEEK} {lab} rankings', _rk_title(key),
               fit([f'Week {WEEK} {lab} rankings: projected points' + ('' if kd_page else ' in PPR, half PPR and standard') + f', opponent and tiers for every {({'flex': 'flex play', 'kicker': 'kicker', 'defense': 'defense'}).get(key, lab)}. Updated {genh}.', f'Week {WEEK} {lab} rankings with projected points, opponent and tiers. Updated {genh}.'], 70, 155),
               f'Week {WEEK} {lab} rankings', f'{len(rows)} {longlab} ranked by projected points, with matchups and tiers.', ans, body,
-              cta=('Compare two players', ''), cta_text='Who should I start? Compare up to 4 players.', featured=key in ('rb', 'flex'), ld_extra=[faq_ld(qas), itemlist(rows, f'Week {WEEK} {lab} rankings')])
+              cta=('Compare two players', ''), cta_text='Who should I start? Compare up to 4 players.', featured=key in ('rb', 'flex', 'superflex'), ld_extra=[faq_ld(qas), itemlist(rows, f'Week {WEEK} {lab} rankings')])
     if RK_SLUGS:
         for w in range(FIRST_RANK_WEEK, WEEK):
             for k in RK_KEYS:
-                if k not in RK_SLUGS: continue
+                if k not in RK_SLUGS or k == 'superflex': continue
                 sl = f'week-{w}-{k}-rankings'; d = ROOT / sl; d.mkdir(exist_ok=True); OLDWEEKS.append(sl)
                 (d / 'index.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Week {w} {RK_NAME[k][0]} rankings have moved to Week {WEEK}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="{URL}{RK_SLUGS[k]}/"><meta http-equiv="refresh" content="0; url=../{RK_SLUGS[k]}/"></head><body><p><a href="../{RK_SLUGS[k]}/">Week {WEEK} {RK_NAME[k][0]} rankings</a></p></body></html>')
                 (d / '.generated').write_text('')

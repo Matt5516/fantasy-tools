@@ -81,6 +81,7 @@ Data as of December 14, 2026. Each player has a dynasty value page at https://dy
 - [Week 15 WR rankings](https://dynastymath.com/week-15-wr-rankings/)
 - [Week 15 TE rankings](https://dynastymath.com/week-15-te-rankings/)
 - [Week 15 Flex rankings](https://dynastymath.com/week-15-flex-rankings/)
+- [Week 15 Superflex rankings](https://dynastymath.com/week-15-superflex-rankings/)
 - [Week 15 Kicker rankings](https://dynastymath.com/week-15-kicker-rankings/)
 - [Week 15 Defense rankings](https://dynastymath.com/week-15-defense-rankings/)
 - [Injury report](https://dynastymath.com/injury-report/)
