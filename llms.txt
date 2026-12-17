@@ -120,14 +120,14 @@ Data as of December 17, 2026. Each player has a dynasty value page at https://dy
 - [Zay Flowers dynasty value](https://dynastymath.com/dynasty-value-zay-flowers/): #24 1QB, 5,809
 - [Ashton Jeanty dynasty value](https://dynastymath.com/dynasty-value-ashton-jeanty/): #25 1QB, 5,698
 - [Chris Olave dynasty value](https://dynastymath.com/dynasty-value-chris-olave/): #26 1QB, 5,648
-- [Nico Collins dynasty value](https://dynastymath.com/dynasty-value-nico-collins/): #27 1QB, 5,432
-- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #28 1QB, 5,350
+- [Nico Collins dynasty value](https://dynastymath.com/dynasty-value-nico-collins/): #27 1QB, 5,418
+- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #28 1QB, 5,363
 - [Drake Maye dynasty value](https://dynastymath.com/dynasty-value-drake-maye/): #29 1QB, 5,032
 - [Luther Burden III dynasty value](https://dynastymath.com/dynasty-value-luther-burden-iii/): #30 1QB, 4,909
-- [Parker Washington dynasty value](https://dynastymath.com/dynasty-value-parker-washington/): #31 1QB, 4,806
-- [Brock Purdy dynasty value](https://dynastymath.com/dynasty-value-brock-purdy/): #32 1QB, 4,776
+- [Joe Burrow dynasty value](https://dynastymath.com/dynasty-value-joe-burrow/): #31 1QB, 4,856
+- [Parker Washington dynasty value](https://dynastymath.com/dynasty-value-parker-washington/): #32 1QB, 4,806
 - [George Pickens dynasty value](https://dynastymath.com/dynasty-value-george-pickens/): #33 1QB, 4,583
-- [Joe Burrow dynasty value](https://dynastymath.com/dynasty-value-joe-burrow/): #34 1QB, 4,538
+- [Brock Purdy dynasty value](https://dynastymath.com/dynasty-value-brock-purdy/): #34 1QB, 4,459
 - [Chuba Hubbard dynasty value](https://dynastymath.com/dynasty-value-chuba-hubbard/): #35 1QB, 4,297
 - [DeVonta Smith dynasty value](https://dynastymath.com/dynasty-value-devonta-smith/): #36 1QB, 4,246
 - [Colston Loveland dynasty value](https://dynastymath.com/dynasty-value-colston-loveland/): #37 1QB, 4,206
@@ -136,7 +136,7 @@ Data as of December 17, 2026. Each player has a dynasty value page at https://dy
 - [Jeremiyah Love dynasty value](https://dynastymath.com/dynasty-value-jeremiyah-love/): #40 1QB, 3,909
 - [De'Von Achane dynasty value](https://dynastymath.com/dynasty-value-de-von-achane/): #41 1QB, 3,897
 - [Bhayshul Tuten dynasty value](https://dynastymath.com/dynasty-value-bhayshul-tuten/): #42 1QB, 3,819
-- [Breece Hall dynasty value](https://dynastymath.com/dynasty-value-breece-hall/): #43 1QB, 3,718
+- [Breece Hall dynasty value](https://dynastymath.com/dynasty-value-breece-hall/): #43 1QB, 3,721
 - [Jonah Coleman dynasty value](https://dynastymath.com/dynasty-value-jonah-coleman/): #44 1QB, 3,657
 - [Javonte Williams dynasty value](https://dynastymath.com/dynasty-value-javonte-williams/): #45 1QB, 3,500
 - [Isaiah Likely dynasty value](https://dynastymath.com/dynasty-value-isaiah-likely/): #46 1QB, 3,474
