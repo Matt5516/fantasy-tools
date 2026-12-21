@@ -46,7 +46,7 @@ These are the healthy players (no injury tag in our data) priced near each 1st o
 | 2027 Late 1st (988) | 1QB | [Justin Herbert](/dynasty-value-justin-herbert/) (QB, 28) | **966** | -22 (-2.2%) | +201 |
 | 2027 Late 1st (1,179) | Superflex | [Kedon Slovis](/dynasty-value-kedon-slovis/) (QB, 25) | 1,172 | -7 (-0.6%) | +267 |
 | 2028 1st (1,685) | 1QB | [T.J. Hockenson](/dynasty-value-t-j-hockenson/) (TE, 29) | **1,639** | -46 (-2.7%) | +216 |
-| 2028 1st (1,974) | Superflex | [Joe Milton](/dynasty-value-joe-milton/) (QB, 26) | 1,974 | +0 (+0.0%) | -244 |
+| 2028 1st (1,974) | Superflex | Joe Milton (QB, 26) | 1,974 | +0 (+0.0%) | -244 |
 
 In 1QB, Luther Burden III (WR, 22) at 4,442 is a match for the early 1st. The mid 1st buys Dalton Kincaid (2,115) and the late 1st buys Justin Herbert (966). In superflex, Zay Flowers lands at 5,154 against 5,252 for the early 1st. Check ages before you swap. Player prices move fast, so read the change column.
 
@@ -78,7 +78,7 @@ The rule: your best piece counts 100%, the second 75%, the third 55%. A deal is 
 | 1QB | 2027 Late 1st | [Justin Herbert](/dynasty-value-justin-herbert/) (QB, 28) | 988 vs 966 | 2.2% |
 | Superflex | 2027 Late 1st | [Kedon Slovis](/dynasty-value-kedon-slovis/) (QB, 25) | 1,179 vs 1,172 | 0.6% |
 | 1QB | 2028 1st | [T.J. Hockenson](/dynasty-value-t-j-hockenson/) (TE, 29) | 1,685 vs 1,639 | 2.7% |
-| Superflex | 2028 1st | [Joe Milton](/dynasty-value-joe-milton/) (QB, 26) | 1,974 vs 1,974 | 0.0% |
+| Superflex | 2028 1st | Joe Milton (QB, 26) | 1,974 vs 1,974 | 0.0% |
 
 Two picks for one star is the other construction: [Drake London](/dynasty-value-drake-london/) (6,111 in 1QB) against 2027 Early 1st plus 2027 Mid 1st prices at 6,107 vs 6,111, a 0.1% gap. In superflex it is [Justin Jefferson](/dynasty-value-justin-jefferson/) (7,061) for the same two picks, 7,072 vs 7,061, a 0.2% gap. You get the star and give up depth, so do it only if your lineup needs the ceiling.
 

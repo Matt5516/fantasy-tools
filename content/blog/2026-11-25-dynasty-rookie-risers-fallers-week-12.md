@@ -24,7 +24,7 @@ Every rookie below is priced against the 2027 pick that costs the same. Values a
 | [Denzel Boston](/dynasty-value-denzel-boston/) (CLE) | WR / 22 | 5 to 6 | 2,532 | **2,894** | 2,184 | +362 (+14.3%) | 10 | 10.5 / 9.4 |
 | [Makai Lemon](/dynasty-value-makai-lemon/) (PHI) | WR / 22 | 8 to 8 | 1,462 | **1,770** | 1,343 | +308 (+21.1%) | 10 | 7.5 / 8.4 |
 | [Antonio Williams](/dynasty-value-antonio-williams/) (WAS) | WR / 22 | 11 to 10 | 815 | **1,092** | 757 | +277 (+34.0%) | 10 | 9.4 / 13 |
-| [Ja'Kobi Lane](/dynasty-value-ja-kobi-lane/) (BAL) | WR / 22 | 21 to 17 | 198 | **341** | 253 | +143 (+72.2%) | 7 | 3.9 / 3.8 |
+| Ja'Kobi Lane (BAL) | WR / 22 | 21 to 17 | 198 | **341** | 253 | +143 (+72.2%) | 7 | 3.9 / 3.8 |
 | [De'Zhaun Stribling](/dynasty-value-de-zhaun-stribling/) (SF) | WR / 23 | 14 to 12 | 752 | **870** | 583 | +118 (+15.7%) | 1 | 0 / — |
 | [Germie Bernard](/dynasty-value-germie-bernard/) (PIT) | WR / 22 | 15 to 13 | 703 | **810** | 571 | +107 (+15.2%) | 10 | 7.8 / 6.3 |
 

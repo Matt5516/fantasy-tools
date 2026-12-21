@@ -44,7 +44,7 @@ Trevor Lawrence gained 859 and moved from 18th to 13th overall. Jayden Daniels (
 | [Bo Nix](/dynasty-value-bo-nix/) | DEN | 26 | **925** | -661 | 3,462 | -1,507 (-30.3%) | 27 to 49 | Active |
 | Drew Lock | SEA | 30 | **121** | -447 | 583 | -1,488 (-71.8%) | 75 to 134 | Questionable |
 | [Patrick Mahomes](/dynasty-value-patrick-mahomes/) | KC | 31 | **2,777** | -997 | 6,401 | -1,342 (-17.3%) | 10 to 18 | Active |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) | LAR | 38 | **271** | -358 | 1,076 | -1,178 (-52.3%) | 72 to 104 | Active |
+| Matthew Stafford | LAR | 38 | **271** | -358 | 1,076 | -1,178 (-52.3%) | 72 to 104 | Active |
 
 J.J. McCarthy is the biggest riser at +1,657 (+157.7%), from 1,051 to 2,708, which moves him from 107th to 61st. Geno Smith added 1,500 to reach 2,382. Tyler Shough gained 1,418, most of the 1,559 he lost the week before. Jared Goff gained 1,328 and is at 4,651.
 

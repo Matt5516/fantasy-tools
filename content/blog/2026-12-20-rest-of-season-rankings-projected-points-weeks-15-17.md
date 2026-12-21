@@ -76,7 +76,7 @@ Brock Bowers leads tight ends at 56.3, 5.6 ahead of Trey McBride. His last three
 | [Davante Adams](/dynasty-value-davante-adams/) | WR | 33.5 | 16.8 | 17.0 | IR |
 | [Colston Loveland](/dynasty-value-colston-loveland/) | TE | 22.9 | 11.4 | 8.6 | Out |
 | [Quinshon Judkins](/dynasty-value-quinshon-judkins/) | RB | 17.8 | 8.9 | 11.6 | Out |
-| [Sione Vaki](/dynasty-value-sione-vaki/) | RB | 5.6 | 2.8 | 3.9 | Out |
+| Sione Vaki | RB | 5.6 | 2.8 | 3.9 | Out |
 
 ## Projected above and below season PPG
 

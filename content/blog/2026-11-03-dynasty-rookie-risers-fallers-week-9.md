@@ -70,7 +70,7 @@ The draft market below is Sleeper dynasty ADP. FFC had no dynasty data on Nov 3,
 | [Mike Washington Jr.](/start-or-sit-mike-washington-jr/) (LV) | 184 | 594 | +223% | **311** | 8 | 4.7 |
 | [Malachi Fields](/dynasty-value-malachi-fields/) (NYG) | 131 | 310 | +137% | **223** | 7 | 6.7 |
 | [Chris Bell](/dynasty-value-chris-bell/) (MIA) | 638 | 482 | -24% | **476** | 7 | 4.2 |
-| [Ja'Kobi Lane](/dynasty-value-ja-kobi-lane/) (BAL) | 310 | 227 | -27% | **234** | 4 | 4.5 |
+| Ja'Kobi Lane (BAL) | 310 | 227 | -27% | **234** | 4 | 4.5 |
 | [Emmett Johnson](/dynasty-value-emmett-johnson/) (KC) | 372 | 63 | -83% | **260** | 7 | 7.3 |
 | Eli Stowers (PHI) | 496 | 2 | -100% | **284** | 2 | 4.2 |
 

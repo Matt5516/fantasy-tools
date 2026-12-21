@@ -42,7 +42,7 @@ These 10 added 11,242 points between them. [Javonte Williams](/dynasty-value-jav
 | [Kyren Williams](/dynasty-value-kyren-williams/) (LAR) | RB15 / 26 | **3,538** | -1,847 (-34.3%) | 16.4 / 9.1 | **Hold** |
 | [Jonathan Taylor](/dynasty-value-jonathan-taylor/) (IND) | RB10 / 27 | **4,626** | -1,279 (-21.7%) | 16.6 / 9.5 | **Buy** |
 | [Brock Purdy](/dynasty-value-brock-purdy/) (SF) | QB9 / 26 | **2,912** | -1,231 (-29.7%) | 23.1 / 23 | **Buy** |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) (LAR) | QB22 / 38 | **508** | -1,172 (-69.8%) | 17.3 / 13.1 | **Hold** |
+| Matthew Stafford (LAR) | QB22 / 38 | **508** | -1,172 (-69.8%) | 17.3 / 13.1 | **Hold** |
 | [Chuba Hubbard](/dynasty-value-chuba-hubbard/) (CAR) | RB16 / 27 | **3,049** | -1,001 (-24.7%) | 20.1 / 24.2 | **Sell** |
 | [Jaylen Warren](/dynasty-value-jaylen-warren/) (PIT) | RB21 / 28 | **2,079** | -982 (-32.1%) | 16.7 / 15.7 | **Sell** |
 | [Zay Flowers](/dynasty-value-zay-flowers/) (BAL) | WR16 / 26 | **5,177** | -876 (-14.5%) | 15.9 / 11 | **Hold** |
@@ -56,7 +56,7 @@ These 10 lost 10,436 points. [Kyren Williams](/dynasty-value-kyren-williams/) fe
 
 **2 fallers carry a sell flag, even after the drop.** [Chuba Hubbard](/dynasty-value-chuba-hubbard/) is down 1,001 (24.7%) to 3,049, yet the market (3,463) is still far above the experts (1,140). [Jaylen Warren](/dynasty-value-jaylen-warren/) is down 982 (32.1%) to 2,079, with the market at 2,706 and the experts at 1,543.
 
-**The holds.** [Matthew Stafford](/dynasty-value-matthew-stafford/) is 38, the oldest faller, and lost 1,172 (69.8%), to 508. That is the largest percentage drop of the group. In superflex he is worth 1,989. [Kenneth Walker III](/dynasty-value-kenneth-walker-iii/) and [Mike Evans](/dynasty-value-mike-evans/) are listed Out. Our data gives a status tag and nothing about a return date, so both are holds.
+**The holds.** Matthew Stafford is 38, the oldest faller, and lost 1,172 (69.8%), to 508. That is the largest percentage drop of the group. In superflex he is worth 1,989. [Kenneth Walker III](/dynasty-value-kenneth-walker-iii/) and [Mike Evans](/dynasty-value-mike-evans/) are listed Out. Our data gives a status tag and nothing about a return date, so both are holds.
 
 ## Buy, sell or hold: the count
 

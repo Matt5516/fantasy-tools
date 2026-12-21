@@ -92,11 +92,11 @@ Quarterbacks swing hardest in superflex: 2 of the 5 risers and 3 of the 5 faller
 |---|---|---|---|---|
 | Drew Lock (SEA) | QB34 / 30 | 583 | -1,264 (-68.4%) | 15.6 / 16.5 |
 | [Javonte Williams](/dynasty-value-javonte-williams/) (DAL) | RB11 / 26 | 3,297 | -1,134 (-25.6%) | 17.4 / 18.1 |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) (LAR) | QB30 / 38 | 1,084 | -1,101 (-50.4%) | 17.3 / 13.1 |
+| Matthew Stafford (LAR) | QB30 / 38 | 1,084 | -1,101 (-50.4%) | 17.3 / 13.1 |
 | [Bryce Young](/dynasty-value-bryce-young/) (CAR) | QB18 / 25 | 3,310 | -1,085 (-24.7%) | 17.8 / 14.8 |
 | [Drake London](/dynasty-value-drake-london/) (ATL) | WR11 / 25, Questionable | 4,655 | -985 (-17.5%) | 13.9 / 10.2 |
 
-[J.J. McCarthy](/dynasty-value-j-j-mccarthy/) is up 1,678 to 2,521 at age 23, and [Geno Smith](/dynasty-value-geno-smith/) is up 1,413 to 2,093 at age 36. Neither one has a 1QB value above 744, which is the point: in 1QB they barely register. Drew Lock fell 1,264 to 583, and [Matthew Stafford](/dynasty-value-matthew-stafford/) fell 1,101 to 1,084. If you play superflex, quarterback prices are where the week's volatility sits.
+[J.J. McCarthy](/dynasty-value-j-j-mccarthy/) is up 1,678 to 2,521 at age 23, and [Geno Smith](/dynasty-value-geno-smith/) is up 1,413 to 2,093 at age 36. Neither one has a 1QB value above 744, which is the point: in 1QB they barely register. Drew Lock fell 1,264 to 583, and Matthew Stafford fell 1,101 to 1,084. If you play superflex, quarterback prices are where the week's volatility sits.
 
 ## Two fair trades from the movers
 

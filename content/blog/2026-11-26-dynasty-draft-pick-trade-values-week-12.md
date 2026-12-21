@@ -50,7 +50,7 @@ These are the players with no injury tag priced nearest each 1st on Nov 25. The 
 | 2027 Late 1st (956) | 1QB | [Bo Nix](/dynasty-value-bo-nix/) (QB, 26) | **945** | -11 (-1.2%) | -442 |
 | 2027 Late 1st (956) | 1QB | [Adonai Mitchell](/dynasty-value-adonai-mitchell/) (WR, 24) | **979** | +23 (+2.4%) | +231 |
 | 2027 Late 1st (1,100) | Superflex | [Jaylen Warren](/dynasty-value-jaylen-warren/) (RB, 28) | 1,104 | +4 (+0.4%) | -429 |
-| 2027 Late 1st (1,100) | Superflex | [Matthew Stafford](/dynasty-value-matthew-stafford/) (QB, 38) | 1,084 | -16 (-1.5%) | -1,156 |
+| 2027 Late 1st (1,100) | Superflex | Matthew Stafford (QB, 38) | 1,084 | -16 (-1.5%) | -1,156 |
 
 [DeVonta Smith](/dynasty-value-devonta-smith/) (WR, 28) is the closest 1QB match for the early 1st at 4,583, 135 points away. In superflex, [Malik Nabers](/dynasty-value-malik-nabers/) lands at 5,469 against 5,319. At the late 1st, [Bo Nix](/dynasty-value-bo-nix/) (QB, 26) is 945. Check ages before you swap. A pick keeps its price. A player rarely does, so check the change column.
 
@@ -65,7 +65,7 @@ The rows count players who moved from one side of a pick's price to the other, w
 | 2027 Mid 1st (2,031) | 1QB | 4: [Emmett Johnson](/dynasty-value-emmett-johnson/) (797 to 3,095), [Saquon Barkley](/dynasty-value-saquon-barkley/) (1,983 to 2,610) and 2 more | 3: [Jaylen Warren](/dynasty-value-jaylen-warren/) (2,043 to 1,502), [Dalton Kincaid](/dynasty-value-dalton-kincaid/) (2,220 to 1,810) and 1 more |
 | 2027 Mid 1st (2,354) | Superflex | 8: [Emmett Johnson](/dynasty-value-emmett-johnson/) (581 to 2,389), [J.J. McCarthy](/dynasty-value-j-j-mccarthy/) (877 to 2,580) and 6 more | 4: [D'Andre Swift](/dynasty-value-d-andre-swift/) (3,248 to 1,896), [Cam Ward](/dynasty-value-cam-ward/) (2,571 to 1,768) and 2 more |
 | 2027 Late 1st (956) | 1QB | 11: [Emmett Johnson](/dynasty-value-emmett-johnson/) (797 to 3,095), [T.J. Hockenson](/dynasty-value-t-j-hockenson/) (567 to 1,465) and 9 more | 10: [Wan'Dale Robinson](/dynasty-value-wan-dale-robinson/) (1,610 to 748), [Travis Kelce](/dynasty-value-travis-kelce/) (1,497 to 696) and 8 more |
-| 2027 Late 1st (1,100) | Superflex | 5: [Emmett Johnson](/dynasty-value-emmett-johnson/) (581 to 2,389), [J.J. McCarthy](/dynasty-value-j-j-mccarthy/) (877 to 2,580) and 3 more | 7: Drew Lock (1,892 to 583), [Matthew Stafford](/dynasty-value-matthew-stafford/) (2,240 to 1,084) and 5 more |
+| 2027 Late 1st (1,100) | Superflex | 5: [Emmett Johnson](/dynasty-value-emmett-johnson/) (581 to 2,389), [J.J. McCarthy](/dynasty-value-j-j-mccarthy/) (877 to 2,580) and 3 more | 7: Drew Lock (1,892 to 583), Matthew Stafford (2,240 to 1,084) and 5 more |
 
 [Emmett Johnson](/dynasty-value-emmett-johnson/) went from 797 to 3,095 in 1QB, a gain of 2,298 and the biggest rise among players valued 1,000 or more. [D'Andre Swift](/dynasty-value-d-andre-swift/) fell from 4,239 to 2,575, the biggest drop (1,664). In superflex the biggest rise is [Emmett Johnson](/dynasty-value-emmett-johnson/) (581 to 2,389) and the biggest drop is [D'Andre Swift](/dynasty-value-d-andre-swift/) (3,248 to 1,896).
 

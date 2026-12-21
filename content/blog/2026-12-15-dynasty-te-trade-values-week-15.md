@@ -56,7 +56,7 @@ The first five rows are the risers, the last three the fallers. [Kyle Pitts Sr.]
 
 [Travis Kelce](/dynasty-value-travis-kelce/) is 37, the oldest tight end in the top 24, and he fell from TE12 to TE13 at 1,180. He still scores 13.1 per game and 13.5 over his last three, and he carries a sell flag. [Chig Okonkwo](/dynasty-value-chig-okonkwo/) lost 142 to 536, the biggest percentage drop in the top 24 at -20.9%. Sam LaPorta dipped just 50 to 3,149, but Isaiah Likely and Tyler Warren both passed him.
 
-Check each one against the [dynasty TE rankings](/dynasty-te-rankings/) before you buy the dip, or see the full [risers and fallers board](/dynasty-value-risers-fallers/). One more number: [Tyler Higbee](/dynasty-value-tyler-higbee/) (age 33) more than doubled to 312, the biggest percentage gain in the top 24 at +112.2%, but he is still only TE21.
+Check each one against the [dynasty TE rankings](/dynasty-te-rankings/) before you buy the dip, or see the full [risers and fallers board](/dynasty-value-risers-fallers/). One more number: Tyler Higbee (age 33) more than doubled to 312, the biggest percentage gain in the top 24 at +112.2%, but he is still only TE21.
 
 ## Three fair TE swaps
 

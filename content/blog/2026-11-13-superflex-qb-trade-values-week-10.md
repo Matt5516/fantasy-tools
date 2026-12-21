@@ -61,7 +61,7 @@ The gap is the extra value a second QB slot adds. These are the five biggest mul
 | [Baker Mayfield](/dynasty-value-baker-mayfield/) | **334** | 1,904 | 5.7x | +1,570 |
 | Aaron Rodgers | **528** | 2,084 | 3.9x | +1,556 |
 | [Malik Willis](/dynasty-value-malik-willis/) | **658** | 2,577 | 3.9x | +1,919 |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) | **507** | 1,985 | 3.9x | +1,478 |
+| Matthew Stafford | **507** | 1,985 | 3.9x | +1,478 |
 | [Justin Herbert](/dynasty-value-justin-herbert/) | **677** | 2,621 | 3.9x | +1,944 |
 | [Josh Allen](/dynasty-value-josh-allen/) | **6,353** | 9,889 | 1.6x | +3,536 |
 

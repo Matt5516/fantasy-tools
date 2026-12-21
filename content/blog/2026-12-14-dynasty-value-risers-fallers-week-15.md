@@ -76,7 +76,7 @@ Quarterbacks drive the falls: 4 of the 5 fallers.
 | [Blake Corum](/dynasty-value-blake-corum/) (LAR) | RB11 / 26 | 3,054 | +1,957 (+178.4%) | 13.1 / 17.9 |
 | [Davante Adams](/dynasty-value-davante-adams/) (LAR) | WR23 / 33, IR | 2,609 | +1,927 (+282.6%) | 17 / 12.1 |
 | [Matthew Golden](/dynasty-value-matthew-golden/) (GB) | WR7 / 23 | 6,394 | +1,921 (+42.9%) | 17.2 / 14.2 |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) (LAR) | QB22 / 38 | 2,854 | +1,662 (+139.4%) | 15.6 / 6.3 |
+| Matthew Stafford (LAR) | QB22 / 38 | 2,854 | +1,662 (+139.4%) | 15.6 / 6.3 |
 | [Christian Watson](/dynasty-value-christian-watson/) (GB) | WR8 / 27 | 5,990 | +1,599 (+36.4%) | 18.4 / 14.5 |
 
 | Player | Pos / age | Superflex value | Change since Dec 7 | PPG / last 3 |

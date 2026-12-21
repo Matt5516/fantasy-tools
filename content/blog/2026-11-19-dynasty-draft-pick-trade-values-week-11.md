@@ -44,7 +44,7 @@ These are the healthy players priced nearest each 1st on Nov 18. We skipped the 
 | 2027 Mid 1st (2,024) | 1QB | [George Kittle](/dynasty-value-george-kittle/) (TE, 33) | **2,120** | +96 (+4.7%) | -693 |
 | 2027 Mid 1st (2,024) | 1QB | [Quinshon Judkins](/dynasty-value-quinshon-judkins/) (RB, 23) | **1,881** | -143 (-7.1%) | -132 |
 | 2027 Mid 1st (2,342) | Superflex | [Rome Odunze](/dynasty-value-rome-odunze/) (WR, 24) | 2,276 | -66 (-2.8%) | +91 |
-| 2027 Mid 1st (2,342) | Superflex | [Matthew Stafford](/dynasty-value-matthew-stafford/) (QB, 38) | 2,240 | -102 (-4.4%) | +193 |
+| 2027 Mid 1st (2,342) | Superflex | Matthew Stafford (QB, 38) | 2,240 | -102 (-4.4%) | +193 |
 | 2027 Late 1st (948) | 1QB | [Josh Downs](/dynasty-value-josh-downs/) (WR, 25) | **952** | +4 (+0.4%) | +293 |
 | 2027 Late 1st (948) | 1QB | [Ollie Gordon II](/dynasty-value-ollie-gordon-ii/) (RB, 22) | **954** | +6 (+0.6%) | -484 |
 | 2027 Late 1st (1,099) | Superflex | [Makai Lemon](/dynasty-value-makai-lemon/) (WR, 22) | 1,116 | +17 (+1.5%) | +7 |

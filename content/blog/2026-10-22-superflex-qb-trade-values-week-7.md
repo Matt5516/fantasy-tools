@@ -67,7 +67,7 @@ The discount is why two pieces rarely add up on paper. In the first 1-for-2 deal
 | [C.J. Stroud](/dynasty-value-c-j-stroud/) | HOU | **2,614** | +1,130 (+76.1%) | 5,734 | Active |
 | [Bo Nix](/dynasty-value-bo-nix/) | DEN | **2,319** | +1,049 (+82.6%) | 5,316 | Active |
 | [Jalen Hurts](/dynasty-value-jalen-hurts/) | PHI | **3,110** | +842 (+37.1%) | 6,430 | IR |
-| [Matthew Stafford](/dynasty-value-matthew-stafford/) | LAR | **718** | -1,136 (-61.3%) | 2,462 | Active |
+| Matthew Stafford | LAR | **718** | -1,136 (-61.3%) | 2,462 | Active |
 | [Jared Goff](/dynasty-value-jared-goff/) | DET | **1,788** | -974 (-35.3%) | 4,713 | Active |
 | [Dak Prescott](/dynasty-value-dak-prescott/) | DAL | **1,134** | -715 (-38.7%) | 4,056 | Active |
 

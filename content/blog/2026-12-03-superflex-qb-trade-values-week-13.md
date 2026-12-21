@@ -42,7 +42,7 @@ These are QBs worth 1,000 or more in superflex on either day. The table shows th
 | [Sam Darnold](/dynasty-value-sam-darnold/) | SEA | 29 | **1,758** | +1,274 | 4,011 | +1,852 (+85.8%) | 78 to 42 | Active |
 | [Michael Penix Jr.](/dynasty-value-michael-penix-jr/) | ATL | 26 | **995** | +744 | 2,876 | +1,800 (+167.3%) | 104 to 59 | Active |
 | [Cam Ward](/dynasty-value-cam-ward/) | TEN | 24 | **956** | +475 | 3,331 | +1,563 (+88.4%) | 89 to 50 | Active |
-| [Joe Milton](/dynasty-value-joe-milton/) | PHI | 26 | **707** | +566 | 2,089 | +1,516 (+264.6%) | 135 to 75 | Active |
+| Joe Milton | PHI | 26 | **707** | +566 | 2,089 | +1,516 (+264.6%) | 135 to 75 | Active |
 | [Dak Prescott](/dynasty-value-dak-prescott/) | DAL | 33 | **1,383** | -943 | 4,386 | -1,361 (-23.7%) | 22 to 33 | Active |
 | [J.J. McCarthy](/dynasty-value-j-j-mccarthy/) | NYG | 23 | **388** | -480 | 1,489 | -1,091 (-42.3%) | 62 to 93 | Active |
 | Deshaun Watson | CLE | 31 | **235** | -320 | 956 | -1,008 (-51.3%) | 83 to 109 | IR |
