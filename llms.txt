@@ -124,7 +124,7 @@ Data as of December 24, 2026. Each player has a dynasty value page at https://dy
 - [Carnell Tate dynasty value](https://dynastymath.com/dynasty-value-carnell-tate/): #28 1QB, 5,387
 - [George Pickens dynasty value](https://dynastymath.com/dynasty-value-george-pickens/): #29 1QB, 5,284
 - [Joe Burrow dynasty value](https://dynastymath.com/dynasty-value-joe-burrow/): #30 1QB, 4,962
-- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #31 1QB, 4,814
+- [Garrett Wilson dynasty value](https://dynastymath.com/dynasty-value-garrett-wilson/): #31 1QB, 4,817
 - [Drake Maye dynasty value](https://dynastymath.com/dynasty-value-drake-maye/): #32 1QB, 4,784
 - [Bhayshul Tuten dynasty value](https://dynastymath.com/dynasty-value-bhayshul-tuten/): #33 1QB, 4,750
 - [Luther Burden III dynasty value](https://dynastymath.com/dynasty-value-luther-burden-iii/): #34 1QB, 4,691
@@ -141,7 +141,7 @@ Data as of December 24, 2026. Each player has a dynasty value page at https://dy
 - [Trevor Lawrence dynasty value](https://dynastymath.com/dynasty-value-trevor-lawrence/): #45 1QB, 3,537
 - [Ladd McConkey dynasty value](https://dynastymath.com/dynasty-value-ladd-mcconkey/): #46 1QB, 3,466
 - [Harold Fannin Jr. dynasty value](https://dynastymath.com/dynasty-value-harold-fannin-jr/): #47 1QB, 3,280
-- [Jonah Coleman dynasty value](https://dynastymath.com/dynasty-value-jonah-coleman/): #48 1QB, 3,235
+- [Jonah Coleman dynasty value](https://dynastymath.com/dynasty-value-jonah-coleman/): #48 1QB, 3,256
 - [Breece Hall dynasty value](https://dynastymath.com/dynasty-value-breece-hall/): #49 1QB, 3,190
 - [KC Concepcion Jr. dynasty value](https://dynastymath.com/dynasty-value-kc-concepcion-jr/): #50 1QB, 3,189
 
